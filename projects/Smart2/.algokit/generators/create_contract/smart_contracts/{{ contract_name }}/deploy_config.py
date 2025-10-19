@@ -1,6 +1,10 @@
 import logging
 
 import algokit_utils
+algorand_client = AlgorandClient()
+random_account = algorand_client.account.random()
+print("Address:", random_account.address)
+print("Mnemonic:", random_account.mnemonic)
 
 logger = logging.getLogger(__name__)
 
